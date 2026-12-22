@@ -14,7 +14,7 @@ setup(
         'botocore==1.7.19',
         'click==6.7',
         'colorama==0.3.9',
-        'docutils==0.14',
+        'docutils==0.23.1',
         'jmespath==0.9.3',
         'python-dateutil==2.6.1',
         's3transfer==0.1.11',
